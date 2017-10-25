@@ -1,0 +1,1 @@
+* Resource consumation on machines must be calculated by time, not by frame.
